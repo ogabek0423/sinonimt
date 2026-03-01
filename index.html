@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Türkçe Sinonim Testi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="container" id="startScreen">
+    <div class="icon-box">
+      <i class="fas fa-book-open"></i>
+    </div>
+    <h1>Türkçe Sinonim Testi</h1>
+    <p>Turk tili sinonimlarini o'rganish uchun ajoyib imkoniyat! 50 ta so'zdan iborat tasodifiy test.</p>
+    <button class="start-btn" onclick="startTest()">
+      Testni boshlash <i class="fas fa-play" style="margin-left: 10px;"></i>
+    </button>
+  </div>
+
+  <div class="container hidden" id="testScreen">
+    <div class="header">
+      <span id="progress"><i class="fas fa-tasks"></i> Savol 1 / 50</span>
+      <span id="scoreDisplay"><i class="fas fa-check"></i> To‘g‘ri: 0</span>
+    </div>
+    <div class="question-box">
+      <h2 id="questionText"></h2>
+      <p id="translationText" style="color: antiquewhite; font-size: 1.3rem; margin-top: -10px; font-style: italic;"></p>
+    </div>
+    <div id="options" class="options-grid"></div>
+    <div id="feedback" class="feedback"></div>
+
+    <button id="nextBtn" class="hidden next-btn" onclick="nextQuestion()">
+      Keyingi savol <i class="fas fa-arrow-right"></i>
+    </button>
+  </div>
+
+  <div class="container hidden" id="resultScreen">
+    <h1>Natijangiz</h1>
+    <div class="score-circle">
+      <span id="finalScoreText">0</span>
+      <small>ball</small>
+    </div>
+    <p id="resultMsg" class="result-message"></p>
+
+    <div class="wrong-list-header">Xatolar ustida ishlash:</div>
+    <div id="wrongAnswersList" class="wrong-list-container"></div>
+
+    <button class="start-btn" onclick="location.reload()">
+      Qayta topshirish <i class="fas fa-redo"></i>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
